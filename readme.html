@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>README - Husnul Hidayat Olist Submission</title>
+  <style>
+    :root {
+      --bg: #f7f8fb;
+      --surface: #ffffff;
+      --ink: #17202a;
+      --muted: #5d6b7a;
+      --line: #d8dee8;
+      --blue: #2563eb;
+      --shadow: 0 10px 30px rgba(26, 35, 50, 0.08);
+      --radius: 8px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      background: linear-gradient(180deg, #ffffff, #f7f8fb 42%);
+    }
+
+    a {
+      color: var(--blue);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .page {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px 22px 56px;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--blue);
+      font-weight: 800;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      margin: 0;
+      max-width: 760px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      min-height: 38px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 8px 12px;
+      cursor: pointer;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .btn.primary {
+      background: var(--blue);
+      border-color: var(--blue);
+      color: white;
+    }
+
+    .document {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .document-head {
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--line);
+      background: #fbfcfe;
+    }
+
+    .document-head h2 {
+      margin: 0 0 6px;
+      font-size: 1.32rem;
+      letter-spacing: 0;
+    }
+
+    .document-head p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .content {
+      padding: 22px;
+    }
+
+    h2 {
+      margin: 26px 0 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      font-size: 1.22rem;
+      letter-spacing: 0;
+    }
+
+    h2:first-child {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: 0;
+    }
+
+    p,
+    li {
+      color: #334155;
+      line-height: 1.65;
+    }
+
+    ul,
+    ol {
+      padding-left: 20px;
+      margin: 0 0 16px;
+    }
+
+    code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    }
+
+    p code,
+    li code {
+      padding: 1px 5px;
+      border-radius: 5px;
+      background: #eef2f7;
+      color: #1f2937;
+      border: 1px solid #dbe3ee;
+      font-size: 0.92em;
+    }
+
+    .code-shell {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: #101827;
+      box-shadow: var(--shadow);
+      margin: 12px 0 18px;
+    }
+
+    .code-head {
+      padding: 10px 14px;
+      background: #182235;
+      color: #dbeafe;
+      font-size: 0.82rem;
+    }
+
+    pre {
+      margin: 0;
+      padding: 16px;
+      overflow-x: auto;
+      color: #e5eefb;
+      font-size: 0.84rem;
+      line-height: 1.55;
+    }
+
+    @media (max-width: 760px) {
+      .topbar {
+        display: grid;
+      }
+
+      .page {
+        padding: 20px 16px 40px;
+      }
+
+      .content {
+        padding: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">README</p>
+        <h1>Husnul Hidayat - Olist Data Engineering Submission</h1>
+        <p class="lead">Project overview, run commands, deployment order, API usage, and validation summary.</p>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="index.html">Back to dashboard</a>
+        <a class="btn" href="details.html#architecture">Architecture docs</a>
+      </div>
+    </header>
+
+    <article class="document">
+      <div class="document-head">
+        <h2>README</h2>
+        <p>Formatted HTML view of the project README.</p>
+      </div>
+      <div class="content">
+        <h2>Included Deliverables</h2>
+        <ul>
+          <li>Frontend reviewer dashboard: <code>index.html</code></li>
+          <li>Formatted source-file viewer: <code>details.html</code></li>
+          <li>GCP data platform architecture: <code>docs/architecture.md</code></li>
+          <li>Data quality and modeling notes: <code>docs/data_quality_and_modeling.md</code></li>
+          <li>Data warehouse ERD: <code>docs/data_warehouse_erd.md</code></li>
+          <li>BigQuery SQL scripts: <code>sql/bigquery/</code></li>
+          <li>Runnable local warehouse SQL: <code>sql/duckdb/</code></li>
+          <li>Local API: <code>api/main.py</code></li>
+        </ul>
+
+        <h2>Reviewer Frontend</h2>
+        <p>Open <code>index.html</code> to review the architecture, data model, validation, SQL previews, API endpoints, and formatted file links from one page. The API section includes a playground that calls the local API and displays the JSON response.</p>
+
+        <h2>Local Setup</h2>
+        <p>The local implementation uses DuckDB because it can read the provided Parquet files directly and stays close to BigQuery SQL for this dataset.</p>
+        <div class="code-shell">
+          <div class="code-head">Build and validate warehouse</div>
+          <pre><code>python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python scripts/build_warehouse.py
+.venv/bin/python scripts/validate_warehouse.py</code></pre>
+        </div>
+        <p>The built database is <code>warehouse/olist.duckdb</code>.</p>
+
+        <h2>API</h2>
+        <div class="code-shell">
+          <div class="code-head">Start the API</div>
+          <pre><code>.venv/bin/python api/main.py --host 127.0.0.1 --port 8080</code></pre>
+        </div>
+        <p>Available endpoints:</p>
+        <ul>
+          <li><code>GET /health</code></li>
+          <li><code>GET /orders/{order_id}</code></li>
+          <li><code>GET /analytics/sales-by-month?start_date=2017-01-01&amp;end_date=2018-12-31</code></li>
+          <li><code>GET /analytics/top-products?limit=10</code></li>
+          <li><code>GET /analytics/seller-performance?limit=10</code></li>
+          <li><code>GET /analytics/review-summary</code></li>
+        </ul>
+
+        <h2>BigQuery Deployment Order</h2>
+        <ol>
+          <li>Upload raw Parquet files to <code>gs://BUCKET_NAME/olist/raw/</code>.</li>
+          <li>Replace <code>PROJECT_ID</code> and <code>BUCKET_NAME</code> in <code>sql/bigquery/*.sql</code>.</li>
+          <li>Run <code>sql/bigquery/00_create_external_raw_tables.sql</code>.</li>
+          <li>Run <code>sql/bigquery/01_clean_staging.sql</code>.</li>
+          <li>Run <code>sql/bigquery/02_create_data_warehouse.sql</code>.</li>
+          <li>Run <code>sql/bigquery/03_sample_analytics.sql</code> for sample analytical queries.</li>
+        </ol>
+
+        <h2>Local Validation Summary</h2>
+        <ul>
+          <li><code>dw.fct_order</code>: 99,441 rows</li>
+          <li><code>dw.fct_order_item</code>: 112,650 rows</li>
+          <li><code>dw.fct_payment</code>: 103,886 rows</li>
+          <li><code>dw.fct_review</code>: 100,000 rows</li>
+          <li>Orders without customer dimension: 0</li>
+          <li>Items without product dimension: 0</li>
+          <li>Items without seller dimension: 0</li>
+        </ul>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
